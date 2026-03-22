@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Night App Settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Night App</h1>
+    <p class="muted">PDF Viewer</p>
+    
+    <label class="label">PDF URL:</label>
+    <input type="text" id="urlInput" class="input" placeholder="https://example.com/file.pdf">
+    
+    <div class="row">
+      <button class="btn" id="openCurrentBtn">Open Current Tab</button>
+      <button class="btn primary" id="openUrlBtn">Open URL</button>
+    </div>
+    
+    <div class="row">
+      <button class="btn" id="openFileBtn">Select Local File</button>
+      <input type="file" id="fileInput" accept="application/pdf" style="display:none">
+    </div>
+    
+    <div id="status" class="status"></div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
